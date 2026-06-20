@@ -1,0 +1,25 @@
+{
+  "name": "claims-reconciliation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "jest",
+    "test:decision": "jest tests/claimDecision.test.js",
+    "test:api": "jest tests/api.test.js",
+    "test:sql": "node sql/validate.js data.sqlite",
+    "test:reconcile": "python3 scripts/reconcile.py data.sqlite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2",
+    "supertest": "^7.2.2"
+  }
+}
